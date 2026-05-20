@@ -2,8 +2,13 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-gray-50 text-gray-900 scroll-smooth">
 
+      {/* ✅ UNDER CONSTRUCTION BANNER */}
+      <div className="fixed top-0 w-full bg-red-600 text-white text-center py-2 z-[100] font-semibold">
+        🚧 Website Under Construction — New features coming soon 🚧
+      </div>
+
       {/* NAVBAR */}
-      <nav className="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+      <nav className="fixed top-10 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
         <div className="max-w-6xl mx-auto flex justify-between items-center p-4">
           <h1 className="font-bold text-lg">Dr. Chaki</h1>
           <div className="space-x-6 text-sm">
@@ -16,7 +21,7 @@ export default function Home() {
       </nav>
 
       {/* HERO */}
-      <section className="text-center pt-40 pb-28 px-6 bg-gradient-to-br from-indigo-600 via-blue-500 to-purple-600 text-white">
+      <section className="text-center pt-44 pb-28 px-6 bg-gradient-to-br from-indigo-600 via-blue-500 to-purple-600 text-white">
         <h1 className="text-6xl md:text-7xl font-extrabold mb-6">
           Dr. Chaki
         </h1>
@@ -91,6 +96,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* PROJECTS */}
+      <section id="projects" className="py-24 px-6 bg-gray-100">
+        <h2 className="text-4xl font-bold mb-12 text-center">Projects</h2>
+
+        <div className="max-w-5xl mx-auto grid gap-8 md:grid-cols-3">
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+            <h3 className="font-semibold text-lg mb-2">Project 1</h3>
+            <p className="text-gray-600 text-sm">
+              Database-driven system for managing structured data efficiently.
+            </p>
+          </div>
+
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+            <h3 className="font-semibold text-lg mb-2">Project 2</h3>
+            <p className="text-gray-600 text-sm">
+              Engineering solution focused on optimizing workflows and automation.
+            </p>
+          </div>
+
+          <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+            <h3 className="font-semibold text-lg mb-2">Project 3</h3>
+            <p className="text-gray-600 text-sm">
+              Data analysis project providing insights and visualization tools.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* CONTACT */}
       <section
         id="contact"
@@ -109,37 +142,6 @@ export default function Home() {
         </a>
       </section>
 
-      {/* PROJECTS */}
-<section id="projects" className="py-24 px-6 bg-gray-100">
-  <h2 className="text-4xl font-bold mb-12 text-center">Projects</h2>
-
-  <div className="max-w-5xl mx-auto grid gap-8 md:grid-cols-3">
-    
-    <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
-      <h3 className="font-semibold text-lg mb-2">Project 1</h3>
-      <p className="text-gray-600 text-sm">
-        Database-driven system for managing structured data efficiently.
-      </p>
-    </div>
-
-    <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
-      <h3 className="font-semibold text-lg mb-2">Project 2</h3>
-      <p className="text-gray-600 text-sm">
-        Engineering solution focused on optimizing workflows and automation.
-      </p>
-    </div>
-
-    <div className="p-6 bg-white rounded-2xl shadow-md hover:shadow-xl transition">
-      <h3 className="font-semibold text-lg mb-2">Project 3</h3>
-      <p className="text-gray-600 text-sm">
-        Data analysis project providing insights and visualization tools.
-      </p>
-    </div>
-
-  </div>
-</section>
-
     </main>
   );
 }
-``
